@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restore, Recoat or Replace? Commercial Roof Checklist</title>
+<meta name="description" content="Answer a few questions about a metal or low-slope commercial roof to see whether repair, recoating, restoration or replacement is the likely path, and what to fix first.">
+<style>
+:root{--ink:#20201d;--mute:#5b5a53;--line:#d2cfc4;--bg:#f7f5ef;--accent:#2f5d50}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:760px;margin:0 auto;padding:32px 16px 48px}
+h1{font-size:clamp(1.6rem,4.5vw,2.2rem);line-height:1.2;margin:0 0 8px}
+h2{font-size:1.25rem;margin:36px 0 8px}
+.lead{margin:0 0 24px;color:var(--mute)}
+fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:14px 0 16px;min-width:0}
+legend{float:left;width:100%;font-weight:700;margin-bottom:6px}
+legend+*{clear:both}
+fieldset label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;cursor:pointer}
+input[type=radio]{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:var(--accent)}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #c98a1b;outline-offset:2px}
+.result{border:2px solid var(--accent);background:#fff;border-radius:8px;padding:18px;margin-top:8px}
+.result h2{margin:0 0 6px;font-size:1.4rem;line-height:1.3}
+.result p{margin:0 0 8px}
+.result h3{font-size:1rem;margin:14px 0 4px}
+button{font:inherit;padding:10px 16px;border:1px solid var(--accent);border-radius:6px;background:#fff;color:var(--accent);cursor:pointer;margin:14px 8px 0 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.95rem}
+th,td{border-top:1px solid var(--line);padding:8px 10px 8px 0;text-align:left;vertical-align:top}
+li{margin-bottom:6px}
+a{color:#1f5a7a}
+footer{margin-top:36px;padding-top:16px;border-top:1px solid var(--line)}
+@media print{body{background:#fff;font-size:11pt}button,.lead{display:none}.result{break-inside:avoid}main{padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>Restore, Recoat or Replace? A Commercial Roof Checklist</h1>
+<p class="lead">Answer the questions for one roof. You get the likely path and a list of what to fix first. It is for commercial, farm and industrial buildings.</p>
+
+<form id="f">
+<fieldset id="q-type"><legend>What kind of roof is it?</legend>
+<label><input type="radio" name="type" value="metal"> Metal panels</label>
+<label><input type="radio" name="type" value="low"> Flat or low-slope (membrane, asphalt, built-up or foam)</label>
+</fieldset>
+<fieldset id="q-deck"><legend>What shape is the deck or framing in?</legend>
+<label><input type="radio" name="deck" value="sound"> Solid, no soft spots or sagging</label>
+<label><input type="radio" name="deck" value="local"> Damaged in small areas</label>
+<label><input type="radio" name="deck" value="wide"> Damaged across much of the roof</label>
+<label><input type="radio" name="deck" value="unsure"> Not sure</label>
+</fieldset>
+<fieldset id="q-wet"><legend>Is the roofing or insulation wet?</legend>
+<label><input type="radio" name="wet" value="dry"> Dry</label>
+<label><input type="radio" name="wet" value="some"> Wet in some areas</label>
+<label><input type="radio" name="wet" value="much"> Wet across much of the roof</label>
+<label><input type="radio" name="wet" value="unsure"> Not sure</label>
+</fieldset>
+<fieldset id="q-rust" data-only="metal" hidden><legend>How bad is the rust?</legend>
+<label><input type="radio" name="rust" value="none"> None</label>
+<label><input type="radio" name="rust" value="surface"> On the surface only</label>
+<label><input type="radio" name="rust" value="some"> Through the steel on a few panels</label>
+<label><input type="radio" name="rust" value="under"> On the underside of panels</label>
+<label><input type="radio" name="rust" value="many"> Through the steel on many panels</label>
+<label><input type="radio" name="rust" value="unsure"> Not sure</label>
+</fieldset>
+<fieldset id="q-drain" data-only="low" hidden><legend>Does water drain off?</legend>
+<label><input type="radio" name="drain" value="ok"> Yes</label>
+<label><input type="radio" name="drain" value="ponds"> No, it stands in low spots</label>
+</fieldset>
+<fieldset id="q-leaks"><legend>Where does it leak?</legend>
+<label><input type="radio" name="leaks" value="none"> No leaks</label>
+<label><input type="radio" name="leaks" value="few"> A few spots</label>
+<label><input type="radio" name="leaks" value="many"> Many spots</label>
+</fieldset>
+<fieldset id="q-surface"><legend>How does the surface look overall?</legend>
+<label><input type="radio" name="surface" value="good"> Good, with life left</label>
+<label><input type="radio" name="surface" value="worn"> Worn, chalking, cracking or faded</label>
+</fieldset>
+<fieldset id="q-coating"><legend>Does it already have a coating?</legend>
+<label><input type="radio" name="coating" value="none"> No</label>
+<label><input type="radio" name="coating" value="bonded"> Yes, and it is firmly attached</label>
+<label><input type="radio" name="coating" value="peeling"> Yes, and it is peeling or blistering</label>
+<label><input type="radio" name="coating" value="unsure"> Not sure</label>
+</fieldset>
+</form>
+
+<section class="result" aria-live="polite">
+<h2 id="title">Start with the roof type</h2>
+<p id="why"></p>
+<div id="todo" hidden><h3>What to do first</h3><ul id="list"></ul></div>
+<div id="actions" hidden><button type="button" id="print">Print</button><button type="button" id="reset">Start over</button></div>
+</section>
+
+<h2>What each path means</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Comparison of roof options"><table>
+<thead><tr><th scope="col">Path</th><th scope="col">When it fits</th><th scope="col">What comes off</th></tr></thead>
+<tbody>
+<tr><th scope="row">Repair</th><td>A few problem spots on a roof with life left</td><td>The damaged spots</td></tr>
+<tr><th scope="row">Recoat</th><td>An old coating that is worn but still attached</td><td>Any loose coating</td></tr>
+<tr><th scope="row">Restore</th><td>A worn surface over a sound, mostly dry roof</td><td>Failed coating and wet material</td></tr>
+<tr><th scope="row">Replace</th><td>Widespread wet insulation, deck damage or rust-through</td><td>The old roof, often down to the deck</td></tr>
+</tbody></table></div>
+
+<h2>Why wet insulation matters most</h2>
+<p>A coating over wet material traps the water. It can come back as blisters, soft spots and peeling. That is why the checklist will not suggest a coating until you know whether the roof is dry.</p>
+<p>Infrared scans show temperature, not water, so they only point to suspect areas. A core cut, a small sample through the roof layers, confirms what is wet. ASTM C1153 covers infrared roof surveys.</p>
+
+<h2>What to record on a roof walk</h2>
+<ul>
+<li>Roof size, age, and any past coatings or repairs</li>
+<li>Each leak, marked on a simple sketch with its distance from two walls</li>
+<li>Soft spots, blisters, open seams and loose fasteners</li>
+<li>Low spots that still hold water after the rest has dried</li>
+<li>Drains, curbs, pipes and rooftop units</li>
+<li>The underside, seen from inside: stains, rust and wet insulation</li>
+</ul>
+<p>Only go up with fall protection and safe access. Stay off roofs that sag or feel soft, and treat skylights as holes.</p>
+
+<h2>Metal roofs have their own warning signs</h2>
+<p>Surface rust can be cleaned and primed. Rust that has gone through the steel, or that started on the underside, needs panel work first. J2's page on <a href="https://j2constructionks.com/metal-roof-restoration/">restoring a metal roof</a> covers the steps from fasteners to topcoat.</p>
+
+<h2>Limits of this checklist</h2>
+<p>It sorts common conditions and cannot see your roof. It does not check structure, code limits on roof layers, warranty terms, asbestos in old roofing, or cost. Have a qualified roofer inspect the roof before you decide.</p>
+
+<footer>Published by <a href="https://j2constructionks.com/roof-restoration/">J2 Construction</a>, a spray foam and roof coating contractor in Holcomb, Kansas. J2 sells roof coating and restoration work, so compare its advice with a second opinion.</footer>
+</main>
+<script src="decide.js"></script>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); }, form = $('f');
+
+  function answers() {
+    var a = {};
+    form.querySelectorAll('input:checked').forEach(function (i) { a[i.name] = i.value; });
+    return a;
+  }
+
+  function update() {
+    var a = answers();
+    form.querySelectorAll('[data-only]').forEach(function (q) { q.hidden = q.dataset.only !== a.type; });
+    var left = RoofCheck.missing(a).length, r = RoofCheck.decide(a);
+    $('title').textContent = r ? r.title : a.type ? left + (left === 1 ? ' question left' : ' questions left') : 'Start with the roof type';
+    $('why').textContent = r ? r.why : '';
+    $('list').textContent = '';
+    if (r) r.todo.forEach(function (t) {
+      var li = document.createElement('li'); li.textContent = t; $('list').appendChild(li);
+    });
+    $('todo').hidden = !r || !r.todo.length;
+    $('actions').hidden = !r;
+  }
+
+  form.addEventListener('change', update);
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  $('print').addEventListener('click', function () { window.print(); });
+  $('reset').addEventListener('click', function () { form.reset(); update(); form.querySelector('input').focus(); });
+  update();
+})();
+</script>
+</body>
+</html>
